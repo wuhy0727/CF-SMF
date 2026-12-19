@@ -1,0 +1,7 @@
+# Optional: only needed if you generate LLM-SFT outputs in this environment.
+-r requirements.txt
+transformers>=4.40
+peft>=0.10
+bitsandbytes>=0.43
+accelerate>=0.29
+Pillow>=10.0

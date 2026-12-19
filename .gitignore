@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Data and model artifacts (large / license-restricted)
+data/*
+!data/README.md
+checkpoints/
+logs/
+outputs/
+runs/
+frames/
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
