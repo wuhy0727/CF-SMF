@@ -202,9 +202,9 @@ If this code is useful, please cite the paper (details will be updated after acc
 ```bibtex
 @article{crcsmf2026,
   title   = {Conformal Risk-Controlled Selective Fusion for Multimodal Sentiment Analysis},
-  author  = {Anonymous},
-  journal = {Pattern Analysis and Applications},
-  year    = {2026},
+  author  = {Houyue Wu},
+  journal = {****},
+  year    = {2027},
   note    = {Manuscript under review}
 }
 ```
