@@ -1,0 +1,12 @@
+release_log.md
+__pycache__/
+.venv/
+work/
+*.npz
+*.npy
+*.pkl
+*.pt
+*.csv
+*.json
+*.log
+analysis_snapshot.py
